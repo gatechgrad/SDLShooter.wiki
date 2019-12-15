@@ -1,1 +1,1 @@
-`https://levidsmith.com/games/sdl-shooter`
+View description and details at Levi D. Smith Games - [https://levidsmith.com/games/sdl-shooter/](https://levidsmith.com/games/sdl-shooter/)
